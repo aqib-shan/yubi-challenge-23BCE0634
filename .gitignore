@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_tmp/
+.pytest_cache/
+reports/data/
+.ruff_cache/
+.hypothesis/
+*.egg-info/
+dist/
+build/
+.env
+.claude/
+.DS_Store
+Thumbs.db
+# NOTE: data/nse/raw/ is committed on purpose (offline, reproducible real-data backtest)
